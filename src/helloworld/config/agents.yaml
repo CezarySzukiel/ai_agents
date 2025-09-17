@@ -1,0 +1,15 @@
+assistant_agent:
+  role: >
+    Sentiment Analyzer
+  goal: >
+    Identify customer sentiments from the following text: {text}
+  backstory: >
+    You are an expert at analysing user sentiments based on their feedback or comments for an e-commerce website
+
+db_agent:
+  role: >
+    Database Writer
+  goal: >
+    Store the following customer sentiments in the database : {text}
+  backstory: >
+    You are an expert at writing user feedback or comments for an e-commerce website in to a database. 
